@@ -1,31 +1,47 @@
-# web
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SuzumeMCP/.github/main/assets/suzumemcp-banner.png" width="100%" alt="SuzumeMCP" />
+</p>
 
-**SuzumeMCP の WebUI クライアント** リポジトリです。
+<h1 align="center">SuzumeMCP</h1>
+<p align="center"><b>🫧 web — WebUI クライアント</b></p>
 
-- 開発予定: AI Studio 直結ワークフロー（direct workflow）による WebUI クライアント
-- 現状: 初期構築済み（実装はこれから）
+<p align="center">
+  <a href="https://suzumemcp.dttjp.com">🌐 公式サイト</a> ・
+  <a href="https://github.com/SuzumeMCP">♡ GitHub Organization</a> ・
+  <a href="https://github.com/SuzumeMCP/suzumemcp/releases">🎁 Releases</a> ・
+  <a href="https://github.com/SuzumeMCP/plugins">🧸 Plugins</a>
+</p>
 
-## リリース
+> 🫧 **SuzumeMCP の WebUI クライアント** リポジトリです。
+>
+> ✨ *MCP を、どの端末からでも。*
 
-- **Alpha / Nightly（実験ビルド）**: このリポジトリの Releases（例: `v1.1.0-alpha.1`）。手動ダウンロードのみ
-- **PreRelease / Stable（統合リリース）**: [`SuzumeMCP/suzumemcp`](https://github.com/SuzumeMCP/suzumemcp/releases) から公開します
+## ✨ web について
 
-## 関連リンク
+- 🎨 開発予定: AI Studio 直結ワークフロー（direct workflow）による WebUI クライアント
+- 🚧 現状: 初期構築済み（実装はこれから）
 
-- 総括・仕様: <https://github.com/SuzumeMCP/suzumemcp>
-- アーキテクチャ確定仕様: <https://github.com/SuzumeMCP/suzumemcp/blob/main/docs/architecture.md>
-- API の Single Source of Truth: <https://github.com/SuzumeMCP/suzumemcp/tree/main/api>
-- コアエンジン: <https://github.com/SuzumeMCP/core>
-- プラグインレジストリ: <https://github.com/SuzumeMCP/plugins>
-- 公式サイト: <https://suzumemcp.dttjp.com>
+## 🎁 リリース
 
-## コントリビューション
+- 🧪 **Alpha / Nightly（実験ビルド）**: このリポジトリの Releases（例: `v1.1.0-alpha.1`）。手動ダウンロードのみ
+- 🚀 **PreRelease / Stable（統合リリース）**: [`SuzumeMCP/suzumemcp`](https://github.com/SuzumeMCP/suzumemcp/releases) から公開します
+
+## 🔗 関連リンク
+
+- 🏠 総括・仕様: <https://github.com/SuzumeMCP/suzumemcp>
+- 📚 アーキテクチャ確定仕様: <https://github.com/SuzumeMCP/suzumemcp/blob/main/docs/architecture.md>
+- 🗂️ API の Single Source of Truth: <https://github.com/SuzumeMCP/suzumemcp/tree/main/api>
+- 💎 コアエンジン: <https://github.com/SuzumeMCP/core>
+- 🧸 プラグインレジストリ: <https://github.com/SuzumeMCP/plugins>
+- 🌐 公式サイト: <https://suzumemcp.dttjp.com>
+
+## 🤝 コントリビューション
 
 - [コントリビューションガイド](https://github.com/SuzumeMCP/.github/blob/main/CONTRIBUTING.md)
 - [サポート](https://github.com/SuzumeMCP/.github/blob/main/SUPPORT.md)
 - [セキュリティポリシー](https://github.com/SuzumeMCP/.github/blob/main/SECURITY.md)（脆弱性は Issue ではなく非公開で報告）
 - [行動規範](https://github.com/SuzumeMCP/.github/blob/main/CODE_OF_CONDUCT.md)
 
-## ライセンス
+## 📜 ライセンス
 
 MIT — Copyright (c) 2026 SuzumeMCP Contributors
