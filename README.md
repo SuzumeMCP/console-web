@@ -4,7 +4,7 @@
 
 # console-web
 
-<p align="center"><b>🫧 console-web — Administrator WebUI / PWA for SuzumeMCP Server (Admin Profile)</b></p>
+<p align="center"><b>🫧 console-web — Administrator WebUI / PWA for SuzumeMCP Server (Console Profile)</b></p>
 
 <p align="center">
   <a href="https://suzumemcp.dttjp.com">🌐 Official site</a> ・
@@ -17,11 +17,12 @@
   <b>English</b> ・ <a href="README.ja.md">日本語</a>
 </p>
 
-> 🫧 **console-web** is the **administrator WebUI / PWA** for SuzumeMCP Server. It runs as a same-origin front end for the **Admin Profile** (`/admin/v0`) and gives administrators a browser workspace for OAuth approval, DCR client review, grants and guardrails, Nodes, files, and server settings.
+> 🫧 **console-web** is the **administrator WebUI / PWA** for SuzumeMCP Server. It runs as a same-origin front end for the **Console Profile** (`/console/v0`) and gives administrators a browser workspace for OAuth approval, DCR client review, grants and guardrails, Nodes, files, and server settings.
 
 ## ✨ Features
 
-- 🪪 **Admin Profile client** — talks to `/admin/v0` of SuzumeMCP Server from the same origin (installable as a PWA).
+- 🪪 **Console Profile client** — talks to `/console/v0` of SuzumeMCP Server from the same origin (installable as a PWA).
+- 📱 **Future native apps & version check** — native apps for Android / iOS are planned; the client checks the Server's API version and features (`GET /api/v0/meta`: `api_version`, `features`) on connect.
 - 🔐 **Passwordless sign-in** — WebAuthn / Passkey first with TOTP fallback and ECDSA P-256 device keys; sensitive actions go through single-use `reauth` (`X-Suzume-Reauth`) bound to the target.
 - 🔁 **Single-flight token refresh** — Web Locks API / `BroadcastChannel` keep refresh-token rotation to one request across tabs, preventing false family revocation on parallel refreshes.
 - 🍪 **Hardened same-origin session** — `__Host-` prefixed `HttpOnly; Secure; SameSite=Strict` cookie with CSRF and `Origin` / `Sec-Fetch-Site` checks, plus idle/max session lifetimes.
@@ -56,13 +57,13 @@
 | Repository | Role |
 | :--- | :--- |
 | [`SuzumeMCP/.github`](https://github.com/SuzumeMCP/.github) | Organization profile and shared community health files (Issue / PR templates, security policy, contribution guide) |
-| [`SuzumeMCP/server`](https://github.com/SuzumeMCP/server) | SuzumeMCP Server — Go engine, four Profiles (MCP / Admin / API / Board), and the specifications in `docs/` |
+| [`SuzumeMCP/server`](https://github.com/SuzumeMCP/server) | SuzumeMCP Server — Go engine, four Profiles (MCP / Console / API / Board), and the specifications in `docs/` |
 | [`SuzumeMCP/suzume-node-protocol`](https://github.com/SuzumeMCP/suzume-node-protocol) | Official Suzume Node Protocol specification and machine-readable schema bundle (`v0.2.0`) |
 | [`SuzumeMCP/nodes`](https://github.com/SuzumeMCP/nodes) | Catalog registry of official and community Nodes (`registry.json`) |
 | [`SuzumeMCP/consoles`](https://github.com/SuzumeMCP/consoles) | Catalog of the administrative consoles — `console-web` and `console-cli` |
-| [`SuzumeMCP/console-web`](https://github.com/SuzumeMCP/console-web) | Administrator WebUI / PWA (Admin Profile) |
+| [`SuzumeMCP/console-web`](https://github.com/SuzumeMCP/console-web) | Administrator WebUI / PWA (Console Profile) |
 | [`SuzumeMCP/console-cli`](https://github.com/SuzumeMCP/console-cli) | `suzumectl` — GUI-free administrator CLI with cross-OS builds |
-| [`SuzumeMCP/suzumemcp`](https://github.com/SuzumeMCP/suzumemcp) | Umbrella repository: overview, architecture spec, API Single Source of Truth, and integrated Stable / PreRelease releases |
+| [`SuzumeMCP/suzumemcp`](https://github.com/SuzumeMCP/suzumemcp) | Umbrella repository: overview, release & distribution architecture, and integrated Stable / PreRelease releases |
 | [`SuzumeMCP/suzumemcp.github.io`](https://github.com/SuzumeMCP/suzumemcp.github.io) | Landing page, documentation site, and auto-update JSON (`/update/stable.json`, `/update/prerelease.json`) |
 | [`SuzumeMCP/apt`](https://github.com/SuzumeMCP/apt) | APT repository metadata and public key for Debian / Ubuntu (`/apt/`) |
 | [`SuzumeMCP/rpm`](https://github.com/SuzumeMCP/rpm) | DNF/RPM repository metadata and public key for Fedora / RHEL (`/rpm/`) |
@@ -86,7 +87,7 @@ SuzumeMCP is **self-hosted software**. There is **no official cloud, hosted, or 
 
 - ✅ Running SuzumeMCP on your own servers, modifying it, embedding it in your own products, or offering it to your own customers or employees is welcome under the Apache License 2.0 — including use by reputable companies.
 - ⚠️ If you run a service based on SuzumeMCP, do not present it as an official SuzumeMCP service or imply endorsement, partnership, or affiliation.
-- 🚫 Under **Apache License 2.0 Section 6**, the "SuzumeMCP" name, wordmark, and logos may not be used in the name, domain, or branding of a hosted service, or in claims of official endorsement / affiliation, without prior written permission. See [NOTICE](NOTICE).
+- 🚫 Under **Apache License 2.0 Section 6**, the "SuzumeMCP" name, wordmark, and logos may not be used in the name, domain, or branding of a hosted service, or in claims of official endorsement / affiliation, without prior written permission. See [TRADEMARK.md](https://github.com/SuzumeMCP/.github/blob/main/TRADEMARK.md) and [NOTICE](NOTICE).
 
 ## 📜 License
 
